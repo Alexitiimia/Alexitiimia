@@ -1,199 +1,86 @@
-<h1 align="center">Endriky Axel</h1>
-
-<h3 align="center">
-  Founder @ ClickLab • Systems Developer • AI Specialist
-</h3>
+<img src="./assets/axel.svg" width="100%" alt="Endriky Axel — ClickLab · Desenvolvimento de sistemas e IA">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/endriky-657a89197">
-    <img src="https://img.shields.io/badge/LinkedIn-8257E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <!--
-  <a href="https://wa.me/55NUMERO">
-    <img src="https://img.shields.io/badge/ClickLab-18181B?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
-  </a>
-  -->
+  <a href="https://www.instagram.com/clicklab.universaltech/"><img src="./assets/instagram.svg" width="30%" alt="Instagram da ClickLab"></a>
+  <a href="https://wa.me/5548991212947?text=Oi%2C%20Axel%21%20Vim%20pelo%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="./assets/whatsapp.svg" width="30%" alt="Conversar com a ClickLab no WhatsApp"></a>
+  <a href="https://www.linkedin.com/in/endriky-657a89197"><img src="./assets/linkedin.svg" width="30%" alt="LinkedIn de Endriky Axel"></a>
 </p>
 
----
+Sou o Axel, desenvolvedor de sistemas e especialista em **inteligência artificial e web scraping**. Fundei a **ClickLab** para criar software sob medida. Trabalho diretamente com cada cliente, da primeira conversa à implantação.
 
-## 👋 Sobre mim
+## Projetos
 
-Sou fundador da **ClickLab**, desenvolvedor de sistemas e especialista
-em inteligência artificial.
+### Help Store · Vitrine digital e gestão da loja
 
-Minha atuação envolve desenvolvimento de software, automação,
-inteligência artificial, segurança da informação, infraestrutura
-e aquisição de clientes.
+Na Help Store, meu trabalho começa no anúncio e continua depois da venda. Conectei a vitrine digital às campanhas de tráfego pago e criei um funil para qualificar os contatos antes do atendimento.
 
-Tenho uma paixão particular por entender como as coisas funcionam,
-identificar problemas e desenvolver minhas próprias soluções.
+Também desenvolvi o sistema que a equipe usa para operar a loja e fiz a integração com o **Aderi** para atualizar os bancos de dados remotamente.
 
-Desde a manutenção de um componente eletrônico até a arquitetura
-de um sistema empresarial, estou sempre explorando tecnologia.
+| Área | O que a equipe faz pelo sistema |
+| --- | --- |
+| Comercial | Acompanha os contatos da vitrine ao longo do funil de vendas |
+| Estoque e fiscal | Registra a entrada de notas fiscais e controla as movimentações dos produtos |
+| Pós-venda | Registra e acompanha as trocas de mercadorias |
+| Financeiro | Gerencia as operações financeiras da loja |
 
----
+## Web scraping e automação
 
-## 🧪 ClickLab — Laboratório Universal de Tecnologia
+Desenvolvo **coletores autônomos de dados** e scripts para percorrer catálogos, consultar APIs e manter bases atualizadas. Uma das partes que mais me interessam é o que acontece quando uma coleta falha na página 300 de 500.
 
-Desenvolvo soluções personalizadas para empresas, conectando
-tecnologia, operação e estratégias comerciais.
+- **Coleta** · Faço requisições HTTP, percorro páginas e extraio os campos relevantes.
+- **Controle de tráfego** · Ajusto a frequência das consultas aos limites de cada serviço e programo novas tentativas com intervalos progressivos em caso de falhas temporárias.
+- **Persistência** · Salvo o progresso para retomar a coleta do ponto em que parou e evitar registros duplicados.
 
-- Desenvolvimento de sistemas empresariais sob medida
-- Gestão de estoque e movimentação de produtos
-- Integrações fiscais e entrada de notas fiscais
-- Integrações com APIs e gateways de pagamento
-- Automação de processos empresariais
-- Implementação de inteligência artificial
-- Hospedagem e gerenciamento de servidores
-- Desenvolvimento de funis de vendas
+## Inteligência artificial
 
----
+Integro **LLMs locais e modelos na nuvem** a sistemas empresariais. Para escolher o modelo, considero a privacidade dos dados, o tempo de resposta e o custo por tarefa.
 
-## 🧠 Artificial Intelligence
+Na leitura de uma nota fiscal, por exemplo, uma diferença entre “caixa” e “unidade” pode mudar o saldo do estoque. É esse tipo de erro que procuro nos testes antes de automatizar uma atualização.
 
-Trabalho com modelos de linguagem locais e remotos,
-integrando inteligência artificial a aplicações e processos
-empresariais.
-
-- Large Language Models (LLMs)
-- Modelos locais e serviços em nuvem
-- Integração de APIs de inteligência artificial
-- Engenharia de prompts
-- Automação inteligente
-- Processamento e análise de dados
+## Tecnologias
 
 <p>
-  <img src="https://img.shields.io/badge/ChatGPT-18181B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Lovable-FF4785?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,php,react,nextjs,nodejs,fastapi&amp;theme=dark" width="420" alt="Python, TypeScript, JavaScript, PHP, React, Next.js, Node.js e FastAPI">
+  <br>
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,prisma,redis,docker,ubuntu,cloudflare,vscode&amp;theme=dark" width="420" alt="Supabase, PostgreSQL, Prisma, Redis, Docker, Ubuntu, Cloudflare e VS Code">
 </p>
 
----
+Minha combinação favorita é **Supabase + PostgreSQL + Prisma**. Trabalho no Ubuntu com VS Code e uso Redis e Upstash para cache e filas.
 
-## ⚡ Technology Stack
+<details>
+<summary><strong>Outras linguagens e ferramentas</strong></summary>
 
-### Languages
+- **Desenvolvimento** · Java, C, C++, Lua, SQL, HTML e CSS
+- **IA e prototipagem** · Claude, ChatGPT, DeepSeek e Lovable
+- **Serviços** · Firebase, Hostinger, Mercado Pago e outras APIs de pagamento
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,c,cpp,lua,html,css&theme=dark&perline=10"/>
-</p>
+</details>
 
-### Frameworks & Development
+<details>
+<summary><strong>Segurança de aplicações e testes de APIs</strong></summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi&theme=dark"/>
-</p>
+Faço testes de segurança autorizados nas modalidades black box, gray box e white box. Analiso requisições e respostas HTTP, verifico a validação de entradas e testo como a aplicação reage a limites de requisições e falhas temporárias. Documento as evidências, o impacto e as recomendações de correção.
 
-### Databases & Backend
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,prisma,redis,firebase&theme=dark"/>
-</p>
+<details>
+<summary><strong>Tráfego pago e qualificação de leads</strong></summary>
 
-Minha combinação favorita é **Supabase + PostgreSQL + Prisma**,
-com Redis e Upstash para gerenciamento de cache.
+Gerencio campanhas no Google Ads e YouTube, Meta Ads para Instagram e Facebook, TikTok Ads e X Ads. Desenvolvo funis que ajudam a equipe a entender o que o cliente procura, em qual quantidade e para quando, antes da primeira conversa.
 
-### Infrastructure & Tools
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,cloudflare,git,github,vscode,bash&theme=dark"/>
-</p>
+<details>
+<summary><strong>Infraestrutura, redes e hardware</strong></summary>
 
----
+Configuro servidores Linux, instalo redes e câmeras e faço manutenção de computadores AMD e Intel e de celulares. Também monto orçamentos de upgrades e comparo peças e periféricos de acordo com o uso e o orçamento de cada pessoa.
 
-## 🛡️ Cybersecurity
-
-Experiência em análise de segurança, investigação de falhas
-e testes de intrusão autorizados.
-
-- Black Box, White Box e Gray Box
-- Análise de vulnerabilidades
-- Inspeção de requisições HTTP
-- Segurança de aplicações e APIs
-- Análise de redes
-- Prevenção de ataques de injeção
-- Elaboração de relatórios técnicos
-- Recomendações de mitigação e correção
-
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=white"/>
-</p>
-
----
-
-## 📈 Growth & Performance Marketing
-
-Desenvolvo estratégias de aquisição de clientes, campanhas
-de tráfego pago e sistemas de qualificação de leads.
-
-- Gestão de campanhas publicitárias
-- Segmentação de público
-- Desenvolvimento de funis de vendas
-- Captação e qualificação de leads
-- Automação de processos comerciais
-- Análise de desempenho e conversão
-
-<p>
-  <img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TikTok-18181B?style=for-the-badge&logo=tiktok&logoColor=white"/>
-  <img src="https://img.shields.io/badge/X_Ads-18181B?style=for-the-badge&logo=x&logoColor=white"/>
-</p>
-
----
-
-## 🔧 Hardware & Infrastructure
-
-Hardware é uma das minhas maiores paixões.
-
-- Montagem e manutenção de computadores AMD e Intel
-- Diagnóstico e substituição de componentes
-- Consultoria e elaboração de orçamentos
-- Análise de custo-benefício de hardware e periféricos
-- Manutenção de smartphones
-- Instalação e manutenção de redes
-- Instalação de câmeras de segurança
-- Administração de servidores Linux
-
-<p>
-  <img src="https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Intel-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Projetos
-
-### DevFinds
-
-Plataforma de comparação de preços de hardware e eletrônicos,
-criada a partir do meu interesse por tecnologia e pela busca
-de componentes com melhor custo-benefício.
-
-### ClickLab
-
-Minha empresa de desenvolvimento de sistemas, automação,
-inteligência artificial e soluções tecnológicas personalizadas.
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alexitiimia&theme=tokyonight&hide_border=true&background=0D1117&ring=8257E5&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak"/>
-</p>
+</details>
 
 ---
 
 <p align="center">
-  <strong>ClickLab</strong>
-  <br/>
-  <sub>Do hardware à inteligência artificial.</sub>
+  <strong>ClickLab · Laboratório Universal de Tecnologia</strong><br>
+  Tem um processo que toma tempo demais na sua empresa?<br>
+  <a href="https://www.instagram.com/clicklab.universaltech/">Me conta como ele funciona hoje · @clicklab.universaltech</a>
 </p>
