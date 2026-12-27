@@ -1,7 +1,7 @@
 <img src="./assets/axel.svg" width="100%" alt="Endriky Axel — ClickLab · Desenvolvimento de sistemas e IA">
 
 <p align="center">
-  <a href="https://www.instagram.com/clicklab.universaltech/"><img src="./assets/instagram.svg" width="30%" alt="Instagram da ClickLab"></a>
+  <a href="https://www.instagram.com/use.clicklab/"><img src="./assets/instagram.svg" width="30%" alt="Instagram da ClickLab"></a>
   <a href="https://wa.me/5548991212947?text=Oi%2C%20Axel%21%20Vim%20pelo%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="./assets/whatsapp.svg" width="30%" alt="Conversar com a ClickLab no WhatsApp"></a>
   <a href="https://www.linkedin.com/in/endriky-657a89197"><img src="./assets/linkedin.svg" width="30%" alt="LinkedIn de Endriky Axel"></a>
 </p>
